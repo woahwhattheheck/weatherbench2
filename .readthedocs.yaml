@@ -24,9 +24,10 @@ sphinx:
 #    - pdf
 #    - epub
 
-# Optionally declare the Python requirements required to build your docs
+# Resolve documentation tools with the package's Python 3.12 dependencies.
 python:
   install:
     - method: pip
       path: .
-    - requirements: docs/requirements.txt
+      extra_requirements:
+        - docs
